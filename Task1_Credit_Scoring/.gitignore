@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.build/
+env/
+venv/
+.venv/
+
+# Streamlit
+.st_repl_cache/
+
+# Models and Data
+*.joblib
+*.pkl
+data/german_credit.csv
+
+# Reports
+reports/*.json
+reports/evaluation_plots/*.png
+
+# Streamlit secrets (if any)
+.secrets.toml
